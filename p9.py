@@ -1,5 +1,6 @@
-#null
-x=None
+x=10
+y=20
+z=3.15
+sum=x+y+z
 
-print(x)
-print(type(x))
+print(sum)

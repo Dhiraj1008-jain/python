@@ -1,6 +1,2 @@
-#boolen
-x= True
-y = False
-
-print(x)        #true
-print(type(y))  #<class 'bool'>
+empSl=31.5
+print(type(empSl))
