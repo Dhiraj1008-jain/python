@@ -1,2 +1,0 @@
-name="dhiraj"
-print(name)
